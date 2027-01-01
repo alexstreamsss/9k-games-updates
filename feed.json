@@ -1,5 +1,10 @@
 {
- "app": null,
+ "app": {
+  "version": "1.3.0",
+  "url": "https://raw.githubusercontent.com/alexstreamsss/9k-games-updates/main/app/alex-1.3.0.asar",
+  "size": 18256714,
+  "sha256": "8b0975f8723c3e82cbd6f2782d1a35087633640992db5987f7c86a754b23ec14"
+ },
  "games": [
   {
    "id": "he-can-hear-my-voice",
