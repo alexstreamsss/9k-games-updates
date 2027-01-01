@@ -1,9 +1,9 @@
 {
  "app": {
-  "version": "1.4.0",
-  "url": "https://raw.githubusercontent.com/alexstreamsss/9k-games-updates/main/app/alex-1.4.0.asar",
-  "size": 18267215,
-  "sha256": "ebc63d484b47d964cc4995ef380c11a014a01f31f69992765f2079b1d4526567"
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/alexstreamsss/9k-games-updates/main/app/alex-1.5.0.asar",
+  "size": 18277609,
+  "sha256": "f344a7ce169ddfafa248ff4149c9bffffc7d34825d479c0a7ab5a447ba0ea1ff"
  },
  "games": [
   {
