@@ -1,19 +1,19 @@
 {
  "app": {
-  "version": "1.9.12",
-  "url": "https://raw.githubusercontent.com/alexstreamsss/9k-games-updates/main/app/alex-1.9.12.asar",
+  "version": "1.9.13",
+  "url": "https://raw.githubusercontent.com/alexstreamsss/9k-games-updates/main/app/alex-1.9.13.asar",
   "size": 28800403,
-  "sha256": "449869b1127eab04593da818411e1e8f5e79ca2faa97a5c4c79790e116c10c27"
+  "sha256": "e652c9d1393163577193844b16769108edfda17d2985cd911cbdd220d3e88b23"
  },
  "games": [
   {
    "id": "he-can-hear-my-voice",
    "name": "He can hear my voice",
    "about": "Ride an old motorcycle through the night and get to level 50. He runs right behind you, and every sound you make tells him where you are. 3 maps: the canyon, the lost village and the graveyard.",
-   "version": "1.9.12",
-   "url": "https://raw.githubusercontent.com/alexstreamsss/9k-games-updates/main/games/he-can-hear-my-voice-1.9.12.9kgame",
-   "size": 51928491,
-   "sha256": "1165a7a0bf576ac037cbe1723af9d546f7edb700e99a03238ab6fb2020efecf1"
+   "version": "1.9.13",
+   "url": "https://raw.githubusercontent.com/alexstreamsss/9k-games-updates/main/games/he-can-hear-my-voice-1.9.13.9kgame",
+   "size": 51928500,
+   "sha256": "0491bedbe5305c53d4cbc733f35fb04047971ec3a6dec744335212819bacba97"
   }
  ]
 }
